@@ -1,4 +1,4 @@
-﻿namespace SKIT.FlurlHttpClient.Wechat.Work.Models
+namespace SKIT.FlurlHttpClient.Wechat.Work.Models
 {
     /// <summary>
     /// <para>表示 [POST] /cgi-bin/user/list_id 接口的响应。</para>
@@ -15,6 +15,13 @@
                 [Newtonsoft.Json.JsonProperty("userid")]
                 [System.Text.Json.Serialization.JsonPropertyName("userid")]
                 public string UserId { get; set; } = default!;
+
+                /// <summary>
+                /// 获取或设置成员账号。
+                /// </summary>
+                [Newtonsoft.Json.JsonProperty("open_userid")]
+                [System.Text.Json.Serialization.JsonPropertyName("open_userid")]
+                public string OpenUserId { get; set; } = default!;
 
                 /// <summary>
                 /// 获取或设置部门 ID。
